@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Sunny &amp; Butter">
+<title>Support — Sunny &amp; Butter</title>
+<style>:root{--bg:#fffaf0;--fg:#2b2118;--mut:#6b5b4b;--ln:#e6d9c4;--ac:#b4530a;--card:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#1c1712;--fg:#f3ebdf;--mut:#b9a994;--ln:#3a3127;--ac:#ffb066;--card:#251f18}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans SC",Roboto,sans-serif}
+.w{max-width:46rem;margin:0 auto;padding:0 16px}
+header{border-bottom:1px solid var(--ln);padding:14px 0}
+header .w{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+.brand{font-weight:700;font-size:1.1rem}
+nav a,.langs a{display:inline-block;padding:10px 6px;color:var(--ac);text-decoration:none;font-weight:600}
+nav a[aria-current],.langs a[aria-current]{color:var(--fg);text-decoration:underline}
+.langs{font-size:.9rem;color:var(--mut)}
+main{padding:24px 0 48px}h1{font-size:1.7rem;line-height:1.25;margin:.2em 0 .6em}h2{font-size:1.25rem;margin:1.8em 0 .4em}h3{font-size:1.05rem;margin:1.4em 0 .3em}
+a{color:var(--ac)}blockquote{margin:1em 0;padding:.6em 1em;border-left:4px solid var(--ln);color:var(--mut);background:var(--card)}
+table{border-collapse:collapse;width:100%;margin:1em 0;font-size:.95rem}th,td{border:1px solid var(--ln);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--card)}
+ul{padding-left:1.3em}li{margin:.35em 0}code{background:var(--card);padding:0 .25em;border-radius:4px}
+footer{border-top:1px solid var(--ln);padding:16px 0;color:var(--mut);font-size:.9rem}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:12px 16px;margin:12px 0}</style>
+</head>
+<body>
+<main><div class="w">
+<h1>Sunny &amp; Butter</h1>
+<p>Choose a language · Elige el idioma · Chọn ngôn ngữ · 选择语言</p>
+<div class="card"><ul>
+<li><a href="../vi/support.html" hreflang="vi" lang="vi">Tiếng Việt — Hỗ trợ</a></li>
+<li><a href="../en/support.html" hreflang="en" lang="en">English — Support</a></li>
+<li><a href="../es/support.html" hreflang="es" lang="es">Español — Soporte</a></li>
+<li><a href="../zh-Hans/support.html" hreflang="zh-Hans" lang="zh-Hans">简体中文 — 支持</a></li>
+</ul></div>
+<noscript><p>English: <a href="../en/support.html">Support</a></p></noscript>
+</div></main>
+<script>
+(function () {
+  var map = { vi: 'vi', en: 'en', es: 'es', zh: 'zh-Hans' };
+  var list = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en']);
+  var pick = 'en';
+  for (var i = 0; i < list.length; i++) { var k = String(list[i]).toLowerCase().split('-')[0]; if (map[k]) { pick = map[k]; break; } }
+  location.replace('../' + pick + '/support.html');
+})();
+</script>
+</body>
+</html>
